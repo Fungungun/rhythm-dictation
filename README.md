@@ -24,6 +24,12 @@ Two companion tools for daily practice: notate what you hear (**Rhythmic Dictati
 
 ---
 
+## Music Maestro — *Grade 1 Note Values & Rhythm Practice (web/free)*
+A beginner-friendly practice page for **note values, rests, simple rhythm reading, and steady beat**. Built for AMEB Piano Grade 1 families, but useful as a short free rhythm-values drill for early learners.  
+**Link:** https://music.vensoai.com/ameb-grade-1-note-values-practice?utm_source=github&utm_medium=directory&utm_campaign=rhythm-dictation&utm_content=resource-list
+
+---
+
 ## The Rhythm Trainer (Mode A & B)
 Simple, focused web app with two modes: **A)** hear a rhythm and click what you heard, **B)** see a rhythm and pick the audio that matches. Quick, replayable reps that build inner pulse and subdivision sense.  
 **Link:** https://www.therhythmtrainer.com/
